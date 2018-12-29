@@ -25,7 +25,7 @@ Los valores del area, centroide e inercia de el poligono en cuestion.
 ## Metodologia de calculos:
 
 Se usan las formulas del libro Mechanical Symmetry de Joaquín Obregón Cobo.
-Click Para ver el funcionamiento mas a fondo
+[Click para ver las formulas y procedimientos de calculos usados](https://github.com/ZibraMax/inertiamoment/wiki/C%C3%A1lculos)
 
 ## Funcionalidades adicionales
 
