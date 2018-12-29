@@ -1,0 +1,1 @@
+Aqui se mostrara el procedimiento de los calculos para el proyecto. WIP!
